@@ -1,0 +1,69 @@
+<svg width="128" height="128" viewBox="0 0 128 128" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background circle -->
+  <circle cx="64" cy="64" r="60" fill="url(#gradient1)"/>
+  
+  <!-- Owl body -->
+  <ellipse cx="64" cy="75" rx="35" ry="40" fill="#FFFFFF"/>
+  <ellipse cx="64" cy="75" rx="32" ry="37" fill="#F3F4F6"/>
+  
+  <!-- Owl head -->
+  <circle cx="64" cy="50" r="32" fill="#FFFFFF"/>
+  <circle cx="64" cy="50" r="30" fill="#F9FAFB"/>
+  
+  <!-- Ears/tufts -->
+  <path d="M 40 30 Q 35 20 40 15" stroke="#6366F1" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M 88 30 Q 93 20 88 15" stroke="#6366F1" stroke-width="3" fill="none" stroke-linecap="round"/>
+  
+  <!-- Eyes (big and cute) -->
+  <circle cx="52" cy="48" r="10" fill="#FFFFFF" stroke="#1F2937" stroke-width="2"/>
+  <circle cx="76" cy="48" r="10" fill="#FFFFFF" stroke="#1F2937" stroke-width="2"/>
+  
+  <!-- Pupils with sparkle -->
+  <circle cx="54" cy="48" r="6" fill="#1F2937"/>
+  <circle cx="78" cy="48" r="6" fill="#1F2937"/>
+  <circle cx="56" cy="46" r="2" fill="#FFFFFF"/>
+  <circle cx="80" cy="46" r="2" fill="#FFFFFF"/>
+  
+  <!-- Beak -->
+  <path d="M 64 55 L 60 62 L 68 62 Z" fill="#F59E0B"/>
+  
+  <!-- Wings with code symbols -->
+  <ellipse cx="35" cy="75" rx="12" ry="20" fill="#E0E7FF" transform="rotate(-20 35 75)"/>
+  <ellipse cx="93" cy="75" rx="12" ry="20" fill="#E0E7FF" transform="rotate(20 93 75)"/>
+  
+  <!-- Code brackets on wings -->
+  <text x="30" y="78" font-family="monospace" font-size="12" fill="#6366F1" font-weight="bold">&lt;</text>
+  <text x="90" y="78" font-family="monospace" font-size="12" fill="#6366F1" font-weight="bold">/&gt;</text>
+  
+  <!-- Belly pattern (design grid) -->
+  <rect x="54" y="80" width="6" height="6" rx="1" fill="#C7D2FE" opacity="0.6"/>
+  <rect x="62" y="80" width="6" height="6" rx="1" fill="#C7D2FE" opacity="0.6"/>
+  <rect x="70" y="80" width="6" height="6" rx="1" fill="#C7D2FE" opacity="0.6"/>
+  <rect x="54" y="88" width="6" height="6" rx="1" fill="#C7D2FE" opacity="0.6"/>
+  <rect x="62" y="88" width="6" height="6" rx="1" fill="#C7D2FE" opacity="0.6"/>
+  <rect x="70" y="88" width="6" height="6" rx="1" fill="#C7D2FE" opacity="0.6"/>
+  
+  <!-- Feet -->
+  <ellipse cx="55" cy="110" rx="6" ry="4" fill="#F59E0B"/>
+  <ellipse cx="73" cy="110" rx="6" ry="4" fill="#F59E0B"/>
+  
+  <!-- AI sparkles around head -->
+  <circle cx="35" cy="40" r="2" fill="#FBBF24"/>
+  <circle cx="93" cy="40" r="2" fill="#FBBF24"/>
+  <circle cx="45" cy="28" r="1.5" fill="#FBBF24"/>
+  <circle cx="83" cy="28" r="1.5" fill="#FBBF24"/>
+  
+  <!-- Magic wand/cursor -->
+  <path d="M 95 95 L 100 105" stroke="#10B981" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M 100 105 L 102 103 L 104 105 L 106 103 L 108 105" stroke="#10B981" stroke-width="2" stroke-linecap="round" fill="none"/>
+  <circle cx="95" cy="95" r="2" fill="#10B981"/>
+  <path d="M 92 92 L 98 98 M 98 92 L 92 98" stroke="#10B981" stroke-width="1.5" stroke-linecap="round"/>
+  
+  <!-- Gradient definition -->
+  <defs>
+    <linearGradient id="gradient1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#818CF8;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#A78BFA;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+</svg>

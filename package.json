@@ -1,0 +1,61 @@
+{
+  "name": "ocdesigner",
+  "displayName": "OCDesigner AI",
+  "description": "Transform UI screenshots into structured AI prompts with live preview",
+  "version": "1.0.0",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "onView:ocdesigner.designerPanel"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "ocdesigner",
+          "title": "OCDesigner AI",
+          "icon": "media/icon.png"
+        }
+      ]
+    },
+    "views": {
+      "ocdesigner": [
+        {
+          "type": "webview",
+          "id": "ocdesigner.designerPanel",
+          "name": "Designer"
+        }
+      ]
+    },
+    "commands": [
+      {
+        "command": "ocdesigner.clearSession",
+        "title": "OCDesigner: Clear Session"
+      }
+    ]
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/vscode": "^1.85.0",
+    "typescript": "^5.3.0"
+  },
+  "publisher": "OCDESIGNER",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/otaruram/ocdesigner.git"
+  },
+  "bugs": {
+    "url": "https://github.com/otaruram/ocdesigner/issues"
+  },
+  "homepage": "https://github.com/otaruram/ocdesigner#readme"
+}
